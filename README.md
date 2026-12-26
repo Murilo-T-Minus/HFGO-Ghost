@@ -1,38 +1,47 @@
-
 # HFGO Ghost 👻
 
-O HFGO Ghost é um driver experimental para SteamVR desenvolvido com o objetivo de expandir as possibilidades do Oculus Go em experiências de PCVR.
+O **HFGO Ghost** é um driver experimental para SteamVR desenvolvido para explorar uma solução alternativa para jogos VR no Oculus Go, como **Gorilla Tag (GTAG)** e **Gilla**.
 
-O projeto cria um controle virtual adicional, permitindo que o SteamVR reconheça dois controles simultaneamente: o controle físico original do Oculus Go e o controle virtual criado pelo HFGO Ghost.
+O driver cria um controle virtual adicional, identificado como a mão esquerda, com posição fixa em `(0, 0, 0)`. Ele não possui rastreamento independente nem imita os movimentos do controle físico.
 
-# Objetivo
+### 💡 Motivação
 
-Explorar novas possibilidades para um headset VR limitado originalmente a três graus de liberdade (3DoF), utilizando software e a infraestrutura OpenVR.
+Em alguns jogos, como GTAG e Gilla, pode acontecer de uma mão permanecer no chão enquanto a outra acompanha os movimentos do jogador. Isso ocorre porque o Oculus Go possui apenas um controle físico rastreável.
 
-# Características atuais
+O HFGO Ghost experimenta uma abordagem diferente: adicionar um segundo dispositivo lógico ao SteamVR, permitindo que o jogo reconheça uma segunda mão, mesmo que ela ainda não tenha rastreamento próprio.
 
-Criação de um segundo controle virtual no SteamVR.
+### ⚙️ Funcionamento atual
 
-Compatibilidade experimental com o Oculus Go.
+- Cria um controle virtual adicional no SteamVR.
+- Identifica o dispositivo como mão esquerda.
+- Mantém sua posição fixa em `(0, 0, 0)`.
+- Funciona junto ao controle físico do Oculus Go.
 
-Identificação do controle virtual como mão direita.
+### ⚠️ Limitações
 
-Funcionamento simultâneo com o controle físico do Oculus Go.
+- Não rastreia movimentos da segunda mão.
+- Não reproduz os movimentos do controle físico.
+- Não oferece rastreamento 6DoF.
+- A posição fixa pode fazer a mão virtual permanecer no chão ou em outro ponto inadequado, dependendo do jogo.
 
-# Limitações
+**Status:** Experimental. Em desenvolvimento.
 
-O controle virtual possui posição fixa.
+### ‼ Observações 
 
-Não oferece rastreamento independente da mão.
+a melhor coisa para você usar com esse driver, é o driver IVRY, que deixa voce mudar a altura do personagem, ajudando a recentralizar onde o controle vai ficar, mas versões futuras provavelmente terão isso para outros launchers de SteamVR para o Oculus Go, como ALVR
 
-Não adiciona rastreamento posicional 6DoF.
+### 📜 Licença e créditos
 
-Projeto ainda em desenvolvimento experimental.
+O HFGO Ghost é baseado no exemplo simplecontroller do projeto OpenVR, desenvolvido pela Valve Corporation.
 
-# Origem
+O código original do OpenVR é distribuído sob a licença BSD 3-Clause.
 
-O HFGO Ghost surgiu de experimentos com drivers OpenVR e da tentativa de ampliar as possibilidades de utilização do Oculus Go em jogos de PCVR.
+Modificações, adaptações e redistribuições são permitidas conforme os termos dessa licença, desde que os avisos de copyright, as condições e o aviso de isenção de responsabilidade sejam preservados.
 
-# observação!
+Modificações da comunidade
 
-esse projeto é mais por parte se você quizer jogar jogos mais em monke-like-movement, tipo gorilla tag, Gilla, e outros, e esse projeto faz uma segunda mão, para que o steamvr saiba oque ele esta fazendo, normalmente sem esse driver, só aparece uma mao no jogo que nao da para tirar, que restrita o movimento, mas tambem se voce quizer, pode modificar o projeto para algo tipo hand tracking, ou etc, e nem precisa pedir minha permissão, o projeto nao é 100% meu, é uma parte da VALVE
+A comunidade é bem-vinda para estudar, modificar, adaptar e contribuir com o HFGO Ghost.
+
+Créditos: Valve Corporation — OpenVR SDK.
+
+Licensa original da OpenVR: https://github.com/ValveSoftware/openvr/blob/master/LICENSE 
